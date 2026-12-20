@@ -1,0 +1,100 @@
+{
+  "hero": {
+    "eyebrow": "Interior & Architectural Design",
+    "title": "Immersive spaces, *luxuriously* lived.",
+    "text": "LUJO curates bespoke built environments for lifestyle hospitality, conceptual retail, workplace and high-end residential, from the Pacific to the Atlantic.",
+    "button": {
+      "label": "View the portfolio",
+      "url": "/portfolio/"
+    },
+    "slides": [
+      "https://lujocollective.com/wp-content/uploads/2021/07/Le_Meridien_Zhongshan-Zhongshan-Suite-7-973978-1.jpg",
+      "https://lujocollective.com/wp-content/uploads/2021/07/1201_Le_Bistrot_At_Le_Meridian_Zhongshan_04_desktop-slider.jpg",
+      "https://lujocollective.com/wp-content/uploads/2021/07/d49101ad6fddebcb728c93de519aa4a2.jpg",
+      "https://lujocollective.com/wp-content/uploads/2021/07/LM-ZS-02.jpg"
+    ]
+  },
+  "definition": {
+    "word": "Lujo",
+    "sub": "*(Spanish)* /loo-hoh/ · adj. — luxury, luxe, lushness"
+  },
+  "studio": {
+    "eyebrow": "The studio",
+    "lead": "LUJO understands the financial responsibility and impact of design on our clients’ investments.",
+    "paragraphs": [
+      "We analyze each project’s objectives, budget and brand identity as we enter the design process. The outcome exceeds every outward and internal objective: an end product that achieves the brand’s success and its budget target, while respecting the project’s longevity and operation.",
+      "LUJO continues to partner with renowned brands at every scale, executing projects that combine a thoughtful aesthetic and a stronger brand while staying financially viable."
+    ],
+    "link": {
+      "label": "About LUJO",
+      "url": "/about/"
+    }
+  },
+  "marquee": [
+    "Hospitality",
+    "High-end residential",
+    "Conceptual retail",
+    "Workplace",
+    "Furniture & product"
+  ],
+  "work": {
+    "eyebrow": "Selected work",
+    "title": "Projects that endure beyond trend.",
+    "count": 6,
+    "link_label": "All {count} projects"
+  },
+  "dream": {
+    "eyebrow": "Your dream space",
+    "title": "Not less, not more.",
+    "paragraphs": [
+      "LUJO’s mantra of living luxuriously revolves around immersive experiences, born from a well-cultured sense of place and an optimum approach to design.",
+      "Our collective brings together architects, interior designers, furniture and graphic designers from San Francisco, Los Angeles, Miami, Hawaii, Texas, India and the Philippines."
+    ],
+    "images": [
+      "https://lujocollective.com/wp-content/uploads/2021/07/30-1.jpg",
+      "https://lujocollective.com/wp-content/uploads/2019/11/Le_Meridien_Zhongshan-Zhongshan-Suite-7-973978-copy.jpg"
+    ],
+    "button": {
+      "label": "Start a conversation",
+      "url": "/contact/"
+    }
+  },
+  "clients": {
+    "eyebrow": "Trusted by",
+    "title": "Our clients & partners.",
+    "logos": [
+      {
+        "name": "St. Regis Hotels & Resorts",
+        "image": "https://lujocollective.com/wp-content/uploads/2023/02/St.-Regis-Hotels-and-Residences.png"
+      },
+      {
+        "name": "Rosewood Hotels & Resorts",
+        "image": "https://lujocollective.com/wp-content/uploads/2023/02/Rosewood-Hotels-Resorts.png"
+      },
+      {
+        "name": "Bahia Beach Development",
+        "image": "https://lujocollective.com/wp-content/uploads/2023/02/Bahia-Beach-Development-Puerto-Rico.png"
+      },
+      {
+        "name": "SB Architects",
+        "image": "https://lujocollective.com/wp-content/uploads/2023/02/SB-Architects.png"
+      },
+      {
+        "name": "CTF Development",
+        "image": "https://lujocollective.com/wp-content/uploads/2023/02/CTF-Development.png"
+      },
+      {
+        "name": "Unicorp Development",
+        "image": "https://lujocollective.com/wp-content/uploads/2023/02/Unicorp-Development-Orlanda-Florida.png"
+      },
+      {
+        "name": "Casa Natal",
+        "image": "https://lujocollective.com/wp-content/uploads/2023/02/Casa-Natal-Birth-Wellness-Center.png"
+      },
+      {
+        "name": "Paper Culture",
+        "image": "https://lujocollective.com/wp-content/uploads/2023/02/PaperCulture.png"
+      }
+    ]
+  }
+}

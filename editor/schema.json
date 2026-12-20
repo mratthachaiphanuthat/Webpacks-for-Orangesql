@@ -1,0 +1,744 @@
+{
+ "format": "orangesql-editor/1",
+ "pack": "lujo-noir",
+ "build": "python editor/build.py --preview",
+ "documents": [
+  {
+   "id": "site",
+   "label": "Site settings",
+   "file": "data/site.json",
+   "fields": [
+    {
+     "key": "name",
+     "label": "Site name",
+     "type": "text"
+    },
+    {
+     "key": "tagline",
+     "label": "Tagline",
+     "type": "text"
+    },
+    {
+     "key": "brand",
+     "label": "Logo text",
+     "type": "group",
+     "fields": [
+      {
+       "key": "word",
+       "label": "Main word",
+       "type": "text"
+      },
+      {
+       "key": "small",
+       "label": "Small line",
+       "type": "text"
+      }
+     ]
+    },
+    {
+     "key": "nav",
+     "label": "Menu",
+     "type": "list",
+     "item": {
+      "type": "group",
+      "fields": [
+       {
+        "key": "label",
+        "label": "Label",
+        "type": "text"
+       },
+       {
+        "key": "url",
+        "label": "Link",
+        "type": "url"
+       }
+      ]
+     },
+     "item_label": "label"
+    },
+    {
+     "key": "contact",
+     "label": "Contact details",
+     "type": "group",
+     "fields": [
+      {
+       "key": "email",
+       "label": "Email",
+       "type": "email"
+      },
+      {
+       "key": "phone",
+       "label": "Phone",
+       "type": "text"
+      },
+      {
+       "key": "studio",
+       "label": "Studio address",
+       "type": "textarea"
+      },
+      {
+       "key": "linkedin",
+       "label": "LinkedIn URL",
+       "type": "url"
+      }
+     ]
+    },
+    {
+     "key": "footer",
+     "label": "Footer",
+     "type": "group",
+     "fields": [
+      {
+       "key": "headline",
+       "label": "Headline",
+       "type": "textarea",
+       "help": "Use *word* for italic and **word** for bold. A new line starts a new line."
+      },
+      {
+       "key": "button",
+       "label": "Button",
+       "type": "group",
+       "fields": [
+        {
+         "key": "label",
+         "label": "Button text",
+         "type": "text"
+        },
+        {
+         "key": "url",
+         "label": "Link",
+         "type": "url"
+        }
+       ]
+      },
+      {
+       "key": "copyright",
+       "label": "Copyright line",
+       "type": "text",
+       "help": "{year} becomes the current year."
+      },
+      {
+       "key": "note",
+       "label": "Small note",
+       "type": "text"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "home",
+   "label": "Home page",
+   "file": "data/pages/home.json",
+   "fields": [
+    {
+     "key": "hero",
+     "label": "Hero",
+     "type": "group",
+     "fields": [
+      {
+       "key": "eyebrow",
+       "label": "Small heading",
+       "type": "text"
+      },
+      {
+       "key": "title",
+       "label": "Big heading",
+       "type": "text",
+       "help": "Use *word* for italic and **word** for bold."
+      },
+      {
+       "key": "text",
+       "label": "Intro text",
+       "type": "textarea"
+      },
+      {
+       "key": "button",
+       "label": "Button",
+       "type": "group",
+       "fields": [
+        {
+         "key": "label",
+         "label": "Button text",
+         "type": "text"
+        },
+        {
+         "key": "url",
+         "label": "Link",
+         "type": "url"
+        }
+       ]
+      },
+      {
+       "key": "slides",
+       "label": "Slide images",
+       "type": "list",
+       "item": {
+        "type": "image"
+       },
+       "help": "Shown one after another, every 6 seconds."
+      }
+     ]
+    },
+    {
+     "key": "definition",
+     "label": "Definition",
+     "type": "group",
+     "fields": [
+      {
+       "key": "word",
+       "label": "Word",
+       "type": "text"
+      },
+      {
+       "key": "sub",
+       "label": "Pronunciation line",
+       "type": "text",
+       "help": "Use *word* for italic and **word** for bold."
+      }
+     ]
+    },
+    {
+     "key": "studio",
+     "label": "The studio",
+     "type": "group",
+     "fields": [
+      {
+       "key": "eyebrow",
+       "label": "Small heading",
+       "type": "text"
+      },
+      {
+       "key": "lead",
+       "label": "Lead sentence",
+       "type": "textarea"
+      },
+      {
+       "key": "paragraphs",
+       "label": "Paragraphs",
+       "type": "list",
+       "item": {
+        "type": "textarea"
+       }
+      },
+      {
+       "key": "link",
+       "label": "Link",
+       "type": "group",
+       "fields": [
+        {
+         "key": "label",
+         "label": "Link text",
+         "type": "text"
+        },
+        {
+         "key": "url",
+         "label": "Link",
+         "type": "url"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "key": "marquee",
+     "label": "Moving words",
+     "type": "list",
+     "item": {
+      "type": "text"
+     }
+    },
+    {
+     "key": "work",
+     "label": "Selected work",
+     "type": "group",
+     "fields": [
+      {
+       "key": "eyebrow",
+       "label": "Small heading",
+       "type": "text"
+      },
+      {
+       "key": "title",
+       "label": "Heading",
+       "type": "text"
+      },
+      {
+       "key": "count",
+       "label": "How many featured projects",
+       "type": "number"
+      },
+      {
+       "key": "link_label",
+       "label": "Link text",
+       "type": "text",
+       "help": "{count} becomes the number of projects."
+      }
+     ],
+     "help": "Tick 'Show on home page' on a project to feature it."
+    },
+    {
+     "key": "dream",
+     "label": "Dream space",
+     "type": "group",
+     "fields": [
+      {
+       "key": "eyebrow",
+       "label": "Small heading",
+       "type": "text"
+      },
+      {
+       "key": "title",
+       "label": "Heading",
+       "type": "text"
+      },
+      {
+       "key": "paragraphs",
+       "label": "Paragraphs",
+       "type": "list",
+       "item": {
+        "type": "textarea"
+       }
+      },
+      {
+       "key": "images",
+       "label": "Images (two)",
+       "type": "list",
+       "item": {
+        "type": "image"
+       }
+      },
+      {
+       "key": "button",
+       "label": "Button",
+       "type": "group",
+       "fields": [
+        {
+         "key": "label",
+         "label": "Button text",
+         "type": "text"
+        },
+        {
+         "key": "url",
+         "label": "Link",
+         "type": "url"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "key": "clients",
+     "label": "Clients",
+     "type": "group",
+     "fields": [
+      {
+       "key": "eyebrow",
+       "label": "Small heading",
+       "type": "text"
+      },
+      {
+       "key": "title",
+       "label": "Heading",
+       "type": "text"
+      },
+      {
+       "key": "logos",
+       "label": "Logos",
+       "type": "list",
+       "item": {
+        "type": "group",
+        "fields": [
+         {
+          "key": "name",
+          "label": "Client name",
+          "type": "text"
+         },
+         {
+          "key": "image",
+          "label": "Logo",
+          "type": "image"
+         }
+        ]
+       },
+       "item_label": "name"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "about",
+   "label": "About page",
+   "file": "data/pages/about.json",
+   "fields": [
+    {
+     "key": "title",
+     "label": "Page title",
+     "type": "text"
+    },
+    {
+     "key": "hero",
+     "label": "Banner",
+     "type": "group",
+     "fields": [
+      {
+       "key": "eyebrow",
+       "label": "Small heading",
+       "type": "text"
+      },
+      {
+       "key": "title",
+       "label": "Heading",
+       "type": "text"
+      },
+      {
+       "key": "image",
+       "label": "Background image",
+       "type": "image"
+      }
+     ]
+    },
+    {
+     "key": "intro",
+     "label": "Introduction",
+     "type": "group",
+     "fields": [
+      {
+       "key": "lead",
+       "label": "Lead paragraph",
+       "type": "textarea"
+      },
+      {
+       "key": "paragraphs",
+       "label": "Paragraphs",
+       "type": "list",
+       "item": {
+        "type": "textarea"
+       }
+      }
+     ]
+    },
+    {
+     "key": "philosophy",
+     "label": "Philosophy",
+     "type": "group",
+     "fields": [
+      {
+       "key": "eyebrow",
+       "label": "Small heading",
+       "type": "text"
+      },
+      {
+       "key": "title",
+       "label": "Heading",
+       "type": "text"
+      },
+      {
+       "key": "pillars",
+       "label": "Pillars",
+       "type": "list",
+       "item": {
+        "type": "group",
+        "fields": [
+         {
+          "key": "title",
+          "label": "Title",
+          "type": "text"
+         },
+         {
+          "key": "items",
+          "label": "Points",
+          "type": "list",
+          "item": {
+           "type": "textarea"
+          }
+         }
+        ]
+       },
+       "item_label": "title"
+      }
+     ]
+    },
+    {
+     "key": "team",
+     "label": "Team",
+     "type": "group",
+     "fields": [
+      {
+       "key": "eyebrow",
+       "label": "Small heading",
+       "type": "text"
+      },
+      {
+       "key": "title",
+       "label": "Heading",
+       "type": "text"
+      },
+      {
+       "key": "text",
+       "label": "Intro",
+       "type": "textarea"
+      },
+      {
+       "key": "members",
+       "label": "People",
+       "type": "list",
+       "item": {
+        "type": "group",
+        "fields": [
+         {
+          "key": "name",
+          "label": "Name",
+          "type": "text"
+         },
+         {
+          "key": "role",
+          "label": "Role",
+          "type": "text"
+         },
+         {
+          "key": "quote",
+          "label": "Quote",
+          "type": "text"
+         },
+         {
+          "key": "bio",
+          "label": "Biography",
+          "type": "textarea"
+         },
+         {
+          "key": "image",
+          "label": "Photo",
+          "type": "image"
+         },
+         {
+          "key": "email",
+          "label": "Email",
+          "type": "email"
+         }
+        ]
+       },
+       "item_label": "name"
+      }
+     ]
+    },
+    {
+     "key": "cta",
+     "label": "Closing call to action",
+     "type": "group",
+     "fields": [
+      {
+       "key": "eyebrow",
+       "label": "Small heading",
+       "type": "text"
+      },
+      {
+       "key": "title",
+       "label": "Heading",
+       "type": "text"
+      },
+      {
+       "key": "button",
+       "label": "Button",
+       "type": "group",
+       "fields": [
+        {
+         "key": "label",
+         "label": "Button text",
+         "type": "text"
+        },
+        {
+         "key": "url",
+         "label": "Link",
+         "type": "url"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "contact",
+   "label": "Contact page",
+   "file": "data/pages/contact.json",
+   "fields": [
+    {
+     "key": "title",
+     "label": "Page title",
+     "type": "text"
+    },
+    {
+     "key": "hero",
+     "label": "Banner",
+     "type": "group",
+     "fields": [
+      {
+       "key": "eyebrow",
+       "label": "Small heading",
+       "type": "text"
+      },
+      {
+       "key": "title",
+       "label": "Heading",
+       "type": "text"
+      }
+     ]
+    },
+    {
+     "key": "form",
+     "label": "Contact form",
+     "type": "group",
+     "fields": [
+      {
+       "key": "enabled",
+       "label": "Show the form",
+       "type": "boolean"
+      },
+      {
+       "key": "action",
+       "label": "Form handler URL",
+       "type": "url"
+      },
+      {
+       "key": "project_types",
+       "label": "Project types",
+       "type": "list",
+       "item": {
+        "type": "text"
+       }
+      }
+     ],
+     "help": "Leave off until a form handler exists. Visitors then get an email button."
+    }
+   ]
+  },
+  {
+   "id": "portfolio",
+   "label": "Portfolio page",
+   "file": "data/pages/portfolio.json",
+   "fields": [
+    {
+     "key": "title",
+     "label": "Page title",
+     "type": "text"
+    },
+    {
+     "key": "hero",
+     "label": "Banner",
+     "type": "group",
+     "fields": [
+      {
+       "key": "eyebrow",
+       "label": "Small heading",
+       "type": "text"
+      },
+      {
+       "key": "title",
+       "label": "Heading",
+       "type": "text"
+      },
+      {
+       "key": "text",
+       "label": "Intro",
+       "type": "textarea"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "projects",
+   "label": "Projects",
+   "file": "data/projects.json",
+   "collection": "items",
+   "item_label": "title",
+   "fields": [
+    {
+     "key": "title",
+     "label": "Project name",
+     "type": "text"
+    },
+    {
+     "key": "slug",
+     "label": "Web address",
+     "type": "slug",
+     "help": "Letters, numbers and dashes. The page is /slug/."
+    },
+    {
+     "key": "type",
+     "label": "Sector",
+     "type": "select",
+     "options_from": "types"
+    },
+    {
+     "key": "featured",
+     "label": "Show on home page",
+     "type": "boolean"
+    },
+    {
+     "key": "property",
+     "label": "Property name",
+     "type": "text"
+    },
+    {
+     "key": "location",
+     "label": "Location",
+     "type": "text"
+    },
+    {
+     "key": "scope",
+     "label": "Scope",
+     "type": "text"
+    },
+    {
+     "key": "cover",
+     "label": "Cover image",
+     "type": "image"
+    },
+    {
+     "key": "description",
+     "label": "Description paragraphs",
+     "type": "list",
+     "item": {
+      "type": "textarea"
+     }
+    },
+    {
+     "key": "details",
+     "label": "Facts",
+     "type": "list",
+     "item": {
+      "type": "pair",
+      "labels": [
+       "Fact",
+       "Value"
+      ]
+     }
+    },
+    {
+     "key": "gallery",
+     "label": "Gallery images",
+     "type": "list",
+     "item": {
+      "type": "image"
+     }
+    }
+   ],
+   "new_item": {
+    "title": "New project",
+    "slug": "new-project",
+    "type": "residential",
+    "featured": false,
+    "property": "",
+    "location": "",
+    "scope": "Interior design",
+    "cover": "",
+    "description": [],
+    "details": [],
+    "gallery": []
+   }
+  }
+ ]
+}

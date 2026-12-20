@@ -1,0 +1,528 @@
+{
+  "types": [
+    {
+      "slug": "hospitality",
+      "label": "Hospitality"
+    },
+    {
+      "slug": "residential",
+      "label": "Residential"
+    },
+    {
+      "slug": "retail",
+      "label": "Retail"
+    }
+  ],
+  "items": [
+    {
+      "slug": "fisher-island-market",
+      "title": "Fisher Island Market",
+      "type": "retail",
+      "property": "Fisher Island Market",
+      "location": "Fisher Island, Miami, FL",
+      "scope": "Interior design",
+      "cover": "https://lujocollective.com/wp-content/uploads/2023/01/fisher.jpg",
+      "gallery": [
+        "https://lujocollective.com/wp-content/uploads/2023/01/View_1-Loggia-opt-2.jpg",
+        "https://lujocollective.com/wp-content/uploads/2023/01/View_3-Market.jpg"
+      ],
+      "details": [],
+      "description": [],
+      "featured": true
+    },
+    {
+      "slug": "1920-parker",
+      "title": "1920 Parker",
+      "type": "residential",
+      "property": "1920 Parker",
+      "location": "",
+      "scope": "Interior design",
+      "cover": "https://lujocollective.com/wp-content/uploads/2021/08/1920.jpg",
+      "gallery": [
+        "https://lujocollective.com/wp-content/uploads/2021/08/1-scaled.jpg",
+        "https://lujocollective.com/wp-content/uploads/2021/08/3-scaled.jpg",
+        "https://lujocollective.com/wp-content/uploads/2021/08/4-scaled.jpg",
+        "https://lujocollective.com/wp-content/uploads/2021/08/5-scaled.jpg",
+        "https://lujocollective.com/wp-content/uploads/2021/08/6-scaled.jpg",
+        "https://lujocollective.com/wp-content/uploads/2021/08/7-scaled.jpg",
+        "https://lujocollective.com/wp-content/uploads/2021/08/8-scaled.jpg",
+        "https://lujocollective.com/wp-content/uploads/2021/08/9-scaled.jpg",
+        "https://lujocollective.com/wp-content/uploads/2021/08/10-scaled.jpg",
+        "https://lujocollective.com/wp-content/uploads/2021/08/11-scaled.jpg",
+        "https://lujocollective.com/wp-content/uploads/2021/08/12-scaled.jpg",
+        "https://lujocollective.com/wp-content/uploads/2021/08/13-scaled.jpg",
+        "https://lujocollective.com/wp-content/uploads/2021/08/14-scaled.jpg",
+        "https://lujocollective.com/wp-content/uploads/2021/08/15-scaled.jpg",
+        "https://lujocollective.com/wp-content/uploads/2021/08/16-scaled.jpg",
+        "https://lujocollective.com/wp-content/uploads/2021/08/17-scaled.jpg",
+        "https://lujocollective.com/wp-content/uploads/2021/08/18-scaled.jpg",
+        "https://lujocollective.com/wp-content/uploads/2021/08/19-scaled.jpg",
+        "https://lujocollective.com/wp-content/uploads/2021/08/20-scaled.jpg",
+        "https://lujocollective.com/wp-content/uploads/2021/08/21-scaled.jpg",
+        "https://lujocollective.com/wp-content/uploads/2021/08/22-scaled.jpg",
+        "https://lujocollective.com/wp-content/uploads/2021/08/23-scaled.jpg",
+        "https://lujocollective.com/wp-content/uploads/2021/08/24-scaled.jpg",
+        "https://lujocollective.com/wp-content/uploads/2021/08/25-scaled.jpg",
+        "https://lujocollective.com/wp-content/uploads/2021/08/26-scaled.jpg",
+        "https://lujocollective.com/wp-content/uploads/2021/08/27-scaled.jpg",
+        "https://lujocollective.com/wp-content/uploads/2021/08/29-scaled.jpg",
+        "https://lujocollective.com/wp-content/uploads/2021/08/30-scaled.jpg",
+        "https://lujocollective.com/wp-content/uploads/2021/08/31-scaled.jpg",
+        "https://lujocollective.com/wp-content/uploads/2021/08/32-scaled.jpg",
+        "https://lujocollective.com/wp-content/uploads/2021/08/33-scaled.jpg",
+        "https://lujocollective.com/wp-content/uploads/2021/08/34-scaled.jpg",
+        "https://lujocollective.com/wp-content/uploads/2021/08/35-scaled.jpg",
+        "https://lujocollective.com/wp-content/uploads/2021/08/36-scaled.jpg",
+        "https://lujocollective.com/wp-content/uploads/2021/08/37-scaled.jpg",
+        "https://lujocollective.com/wp-content/uploads/2021/08/38-scaled.jpg",
+        "https://lujocollective.com/wp-content/uploads/2021/08/39-scaled.jpg",
+        "https://lujocollective.com/wp-content/uploads/2021/08/40-scaled.jpg",
+        "https://lujocollective.com/wp-content/uploads/2021/08/41-scaled.jpg",
+        "https://lujocollective.com/wp-content/uploads/2021/08/42-scaled.jpg",
+        "https://lujocollective.com/wp-content/uploads/2021/08/43-scaled.jpg"
+      ],
+      "details": [],
+      "description": [],
+      "featured": true
+    },
+    {
+      "slug": "wainwright-residence",
+      "title": "Wainwright Residence",
+      "type": "residential",
+      "property": "Wainwright Residence",
+      "location": "",
+      "scope": "Interior design",
+      "cover": "https://lujocollective.com/wp-content/uploads/2021/07/port.jpg",
+      "gallery": [
+        "https://lujocollective.com/wp-content/uploads/2021/07/12018-11-05_Tiller_Dawes_Wainwright-2532x-HDR-Edit-Edit-V2.jpg",
+        "https://lujocollective.com/wp-content/uploads/2021/07/2018-11-05_Tiller_Dawes_Wainwright-2562-Edit.jpg",
+        "https://lujocollective.com/wp-content/uploads/2021/07/2018-11-05_Tiller_Dawes_Wainwright-2550-Edit.jpg",
+        "https://lujocollective.com/wp-content/uploads/2021/07/2018-11-05_Tiller_Dawes_Wainwright-2558-Edit.jpg",
+        "https://lujocollective.com/wp-content/uploads/2021/07/2018-11-05_Tiller_Dawes_Wainwright-2698x-Edit-Edit-V2.jpg",
+        "https://lujocollective.com/wp-content/uploads/2021/07/2018-11-05_Tiller_Dawes_Wainwright-2664-Edit-1.jpg",
+        "https://lujocollective.com/wp-content/uploads/2021/07/2018-11-05_Tiller_Dawes_Wainwright-2760-Edit.jpg",
+        "https://lujocollective.com/wp-content/uploads/2021/07/2018-11-05_Tiller_Dawes_Wainwright-2713-HDR-Edit-2-Edit-V2.jpg",
+        "https://lujocollective.com/wp-content/uploads/2021/07/2018-11-05_Tiller_Dawes_Wainwright-2767-Edit.jpg",
+        "https://lujocollective.com/wp-content/uploads/2021/07/2018-11-05_Tiller_Dawes_Wainwright-2739-Edit.jpg",
+        "https://lujocollective.com/wp-content/uploads/2021/07/2018-11-05_Tiller_Dawes_Wainwright-2754-Edit.jpg",
+        "https://lujocollective.com/wp-content/uploads/2021/07/2018-11-05_Tiller_Dawes_Wainwright-2802x-Edit-Edit-V2-1.jpg",
+        "https://lujocollective.com/wp-content/uploads/2021/07/14-1.jpg",
+        "https://lujocollective.com/wp-content/uploads/2021/07/15-1.jpg",
+        "https://lujocollective.com/wp-content/uploads/2021/07/17-1.jpg",
+        "https://lujocollective.com/wp-content/uploads/2021/07/18-1.jpg",
+        "https://lujocollective.com/wp-content/uploads/2021/07/19-1.jpg",
+        "https://lujocollective.com/wp-content/uploads/2021/07/20-1.jpg",
+        "https://lujocollective.com/wp-content/uploads/2021/07/16-1.jpg"
+      ],
+      "details": [],
+      "description": [],
+      "featured": true
+    },
+    {
+      "slug": "st-regis-residence-long-boat-key-fl",
+      "title": "St. Regis Residence, Long Boat Key, FL",
+      "type": "residential",
+      "property": "St. Regis Residences",
+      "location": "Longboat Key, FL",
+      "scope": "Interior design",
+      "cover": "https://lujocollective.com/wp-content/uploads/2021/07/portregies2.jpg",
+      "gallery": [
+        "https://lujocollective.com/wp-content/uploads/2021/07/LUJO_LBK_Residents-Amenity-Reception.jpg",
+        "https://lujocollective.com/wp-content/uploads/2021/07/reception-plan.jpg",
+        "https://lujocollective.com/wp-content/uploads/2021/07/LUJO_LBK_Residents-Amenity-Lounge.jpg",
+        "https://lujocollective.com/wp-content/uploads/2021/07/Lounge-Plan.jpg",
+        "https://lujocollective.com/wp-content/uploads/2021/07/fitness-plan_revised.jpg",
+        "https://lujocollective.com/wp-content/uploads/2021/07/Restroom-Plan.jpg",
+        "https://lujocollective.com/wp-content/uploads/2021/07/Restroom-Elevation-Opt.2.jpg",
+        "https://lujocollective.com/wp-content/uploads/2021/07/LUJO_LBK_P1-Residential-Parking-Lobbies_View2-1.jpg"
+      ],
+      "details": [],
+      "description": [],
+      "featured": true
+    },
+    {
+      "slug": "st-regis-ocean-drive-residence-puerto-rico",
+      "title": "St. Regis Ocean Drive Residence, Puerto Rico",
+      "type": "hospitality",
+      "property": "St. Regis Bahia Beach Resort & Residences",
+      "location": "Río Grande, Puerto Rico",
+      "scope": "Interior design",
+      "cover": "https://lujocollective.com/wp-content/uploads/2021/07/portregies.jpg",
+      "gallery": [
+        "https://lujocollective.com/wp-content/uploads/2021/07/5e8cbe2785360a75f08837cf_Unit-3301-min-p-2000.jpeg",
+        "https://lujocollective.com/wp-content/uploads/2021/08/8.png",
+        "https://lujocollective.com/wp-content/uploads/2021/07/5e8cc032379185381bbc8c5d_Unit-2201-min-p-2000.jpeg",
+        "https://lujocollective.com/wp-content/uploads/2021/07/5f1b35a6f0d54cfd0da37947_421A3966_2-p-2000.jpeg",
+        "https://lujocollective.com/wp-content/uploads/2021/07/sjuxr-exterior-living-6272-hor-clsc.jpg",
+        "https://lujocollective.com/wp-content/uploads/2021/07/sjuxr-first-level-balcony-6274-hor-clsc.jpg",
+        "https://lujocollective.com/wp-content/uploads/2021/07/sjuxr-king-suite-3385-hor-clsc.jpg",
+        "https://lujocollective.com/wp-content/uploads/2021/07/sjuxr-master-bedroom-6278-hor-clsc.jpg",
+        "https://lujocollective.com/wp-content/uploads/2021/07/sjuxr-ocean-front-masterbedroom-6275-hor-clsc.jpg",
+        "https://lujocollective.com/wp-content/uploads/2021/07/sjuxr-ocean-master-bedroom-6276-hor-clsc.jpg",
+        "https://lujocollective.com/wp-content/uploads/2021/07/sjuxr-penthouse-exteriorliving-6264-hor-clsc.jpg",
+        "https://lujocollective.com/wp-content/uploads/2021/07/sjuxr-penthouse-oceanviews-6263-hor-clsc.jpg",
+        "https://lujocollective.com/wp-content/uploads/2021/07/sjuxr-penthouse-pool-6265-hor-clsc.jpg",
+        "https://lujocollective.com/wp-content/uploads/2021/07/sjuxr-penthouse-terrace-6268-hor-clsc.jpg",
+        "https://lujocollective.com/wp-content/uploads/2021/07/sjuxr-queen-resort-view-6280-hor-clsc.jpg",
+        "https://lujocollective.com/wp-content/uploads/2021/07/sjuxr-suite-diningroom-3387-hor-clsc.jpg"
+      ],
+      "details": [
+        [
+          "Project completion",
+          "Hotel renovation 2018 · Hotel expansion 2021"
+        ],
+        [
+          "Site area",
+          "483 acres"
+        ],
+        [
+          "Project area",
+          "825,680 sf (existing hotel) · 165,800 sf (residence) · 77,000 sf (hotel expansion)"
+        ],
+        [
+          "No. of stories",
+          "3 (existing hotel) · 6 (residence) · 6 (expansion tower)"
+        ],
+        [
+          "No. of keys",
+          "104 rooms & 35 suites (existing hotel) · 40 rooms & 20 suites (expansion) · 30 residential units"
+        ]
+      ],
+      "description": [
+        "Nestled between one of Puerto Rico’s largest secluded beaches and the lush natural forest of El Yunque Peak, St. Regis Bahia Beach Resort is Puerto Rico’s premier destination resort. The resort was reopened in December 2018 after major renovation from hurricane Maria’s aftermath. The highly-anticipated contemporary resort expansion is scheduled to open in early 2021, consisting of contemporary six floor guest tower expansion takes inspiration from the colors, textures, shapes, and forms of the land and of the Caribbean Ocean and is tailored with uncompromising elegance, bespoke details, and signature elements that are uniquely St. Regis. Natural materials and earth tones create the foundation, while hints of golden hues blossom through details in the architecture and furnishings. Complimented by the soothing teal and turquoise of the ocean and combined with the rich detail of the expertly curated furniture and decorative elements, the design results in an inspiring contemporary beach aesthetic. Set to open in early 2019, the St.Regis Ocean Drive Residences is a new approach to tropical living. By blending the best of the natural environment with top of the line technologies, convenience and beauty are reinvented. Through the use of materials, textures, and hues from the natural surroundings, the interiors transition seamlessly to the outdoors with an open air foyer that flows into the great room and out to the patio beyond, creating a truly ideal indoor/outdoor experience. With a priceless view of the ocean, the master bedroom takes comfort and luxury to a new level and is complemented by the spa experience of the master bathroom. Two additional bedrooms surround family and friends with exquisite bespoke luxury and detail."
+      ],
+      "featured": true
+    },
+    {
+      "slug": "4135-emerald",
+      "title": "4135 Emerald",
+      "type": "residential",
+      "property": "4135 Emerald",
+      "location": "Oakland, CA",
+      "scope": "Interior design",
+      "cover": "https://lujocollective.com/wp-content/uploads/2021/07/headerport2.jpg",
+      "gallery": [
+        "https://lujocollective.com/wp-content/uploads/2021/08/783b5344-e906-4165-aacd-56bba0f35c2e.jpg",
+        "https://lujocollective.com/wp-content/uploads/2021/08/4135-Emerald8.png",
+        "https://lujocollective.com/wp-content/uploads/2021/07/4135-Emerald5.png",
+        "https://lujocollective.com/wp-content/uploads/2021/08/7181c913-d8aa-470b-acf1-2854e5d55977.jpg",
+        "https://lujocollective.com/wp-content/uploads/2021/08/fa49691f-8ca7-4634-9cd8-5af050b0fa86.jpg",
+        "https://lujocollective.com/wp-content/uploads/2021/07/4135-Emerald14.png",
+        "https://lujocollective.com/wp-content/uploads/2021/07/4135-Emerald15.png",
+        "https://lujocollective.com/wp-content/uploads/2021/07/4135-Emerald17.png",
+        "https://lujocollective.com/wp-content/uploads/2021/07/4135-Emerald27.png",
+        "https://lujocollective.com/wp-content/uploads/2021/08/emerald30.jpg",
+        "https://lujocollective.com/wp-content/uploads/2021/08/c59606db-b66a-4115-9e4b-a3916055dc24-2.jpg",
+        "https://lujocollective.com/wp-content/uploads/2021/08/4135-Emerald32.png",
+        "https://lujocollective.com/wp-content/uploads/2021/07/4135-Emerald40.png",
+        "https://lujocollective.com/wp-content/uploads/2021/08/d99b3571-e977-4b9d-8d84-3a6451ee5ae7.jpg",
+        "https://lujocollective.com/wp-content/uploads/2021/08/fb0b9e00-80e2-4ea6-b3c1-0f1d7327e441.jpg"
+      ],
+      "details": [],
+      "description": [],
+      "featured": true
+    },
+    {
+      "slug": "intercontinental-presidential-suite",
+      "title": "InterContinental Presidential Suite",
+      "type": "hospitality",
+      "property": "InterContinental Presidential Suite",
+      "location": "China",
+      "scope": "Interior design",
+      "cover": "https://lujocollective.com/wp-content/uploads/2021/07/interport2.jpg",
+      "gallery": [
+        "https://lujocollective.com/wp-content/uploads/2021/07/2554_Crowne-Plaza-Jinan-13.jpg",
+        "https://lujocollective.com/wp-content/uploads/2021/07/2546_Crowne-Plaza-Jinan-05.jpg",
+        "https://lujocollective.com/wp-content/uploads/2021/07/2553_Crowne-Plaza-Jinan-12.jpg",
+        "https://lujocollective.com/wp-content/uploads/2021/07/2555_Crowne-Plaza-Jinan-14.jpg",
+        "https://lujocollective.com/wp-content/uploads/2021/07/2552_Crowne-Plaza-Jinan-11.jpg",
+        "https://lujocollective.com/wp-content/uploads/2021/07/2544_Crowne-Plaza-Jinan-04-scaled.jpg",
+        "https://lujocollective.com/wp-content/uploads/2021/07/intercontinental-jinan-5001554043-2x1-1-scaled.jpeg",
+        "https://lujocollective.com/wp-content/uploads/2021/07/intercon-jinan2.jpg",
+        "https://lujocollective.com/wp-content/uploads/2021/07/intercontinental-jinan-5001554139-2x1-1-scaled.jpeg",
+        "https://lujocollective.com/wp-content/uploads/2021/07/intercon-jinan-1-scaled.jpg",
+        "https://lujocollective.com/wp-content/uploads/2021/07/intercon-jinan-6-scaled.jpg"
+      ],
+      "details": [],
+      "description": [],
+      "featured": false
+    },
+    {
+      "slug": "green-town-rose-garden",
+      "title": "Greentown Rose Garden",
+      "type": "residential",
+      "property": "Greentown Rose Garden, Apartment 2A",
+      "location": "Yiwu, China",
+      "scope": "Interior design",
+      "cover": "https://lujocollective.com/wp-content/uploads/2021/07/greenport2.jpg",
+      "gallery": [
+        "https://lujocollective.com/wp-content/uploads/2021/07/2.jpg",
+        "https://lujocollective.com/wp-content/uploads/2021/07/large_2687_19-1.jpg",
+        "https://lujocollective.com/wp-content/uploads/2021/07/3.jpg",
+        "https://lujocollective.com/wp-content/uploads/2021/07/4.jpg",
+        "https://lujocollective.com/wp-content/uploads/2021/07/5.jpg",
+        "https://lujocollective.com/wp-content/uploads/2021/07/6.jpg",
+        "https://lujocollective.com/wp-content/uploads/2021/07/8.jpg",
+        "https://lujocollective.com/wp-content/uploads/2021/07/9.jpg",
+        "https://lujocollective.com/wp-content/uploads/2021/07/10.jpg",
+        "https://lujocollective.com/wp-content/uploads/2021/07/11.jpg",
+        "https://lujocollective.com/wp-content/uploads/2021/07/12.jpg",
+        "https://lujocollective.com/wp-content/uploads/2021/07/13.jpg",
+        "https://lujocollective.com/wp-content/uploads/2021/07/14.jpg",
+        "https://lujocollective.com/wp-content/uploads/2021/07/15.jpg",
+        "https://lujocollective.com/wp-content/uploads/2021/07/16.jpg",
+        "https://lujocollective.com/wp-content/uploads/2021/07/17.jpg",
+        "https://lujocollective.com/wp-content/uploads/2021/07/18.jpg",
+        "https://lujocollective.com/wp-content/uploads/2021/07/19.jpg",
+        "https://lujocollective.com/wp-content/uploads/2021/07/20.jpg",
+        "https://lujocollective.com/wp-content/uploads/2021/07/21.jpg",
+        "https://lujocollective.com/wp-content/uploads/2021/07/22.jpg",
+        "https://lujocollective.com/wp-content/uploads/2021/07/23.jpg",
+        "https://lujocollective.com/wp-content/uploads/2021/07/24.jpg",
+        "https://lujocollective.com/wp-content/uploads/2021/07/26-copy.jpg",
+        "https://lujocollective.com/wp-content/uploads/2021/07/27-copy.jpg",
+        "https://lujocollective.com/wp-content/uploads/2021/07/28.jpg",
+        "https://lujocollective.com/wp-content/uploads/2021/07/29.jpg",
+        "https://lujocollective.com/wp-content/uploads/2021/07/30-2.jpg",
+        "https://lujocollective.com/wp-content/uploads/2021/07/31.jpg",
+        "https://lujocollective.com/wp-content/uploads/2021/07/32-copy.jpg",
+        "https://lujocollective.com/wp-content/uploads/2021/07/large_2682_2.jpg",
+        "https://lujocollective.com/wp-content/uploads/2021/07/large_2683_4.jpg",
+        "https://lujocollective.com/wp-content/uploads/2021/07/large_2686_16.jpg"
+      ],
+      "details": [
+        [
+          "Project completion",
+          "May 2015"
+        ],
+        [
+          "Site area",
+          "162 m²"
+        ],
+        [
+          "Bedrooms",
+          "3"
+        ],
+        [
+          "Bathrooms",
+          "3"
+        ]
+      ],
+      "description": [
+        "The Yiwu Rose Garden Residential Towers are a private residence designed to reflect a warm and serene mood enhanced by soft color harmonies complemented by the abundance of natural daylight. Selectively appointed details are thoughtfully integrated to anticipate every need of residents, offering luxury and comfort in each space.",
+        "The design improved the plan layout by connecting the view from both balconies with a less compartmentalized great room with a study area in the center of the space. The master ensuite is re- layouted to the capitalized the view at the corner of the tower. The furniture selections reflect luxurious contemporary lifestyle."
+      ],
+      "featured": false
+    },
+    {
+      "slug": "le-meridien-zhongshan",
+      "title": "Le Méridien Zhongshan",
+      "type": "hospitality",
+      "property": "Le Méridien Zhongshan",
+      "location": "Zhongshan, China",
+      "scope": "Interior design",
+      "cover": "https://lujocollective.com/wp-content/uploads/2019/11/port3.jpg",
+      "gallery": [
+        "https://lujocollective.com/wp-content/uploads/2019/11/15537515096535.jpg",
+        "https://lujocollective.com/wp-content/uploads/2019/11/1300_Le_Meridian_Hotel_01_desktop-slider.jpg",
+        "https://lujocollective.com/wp-content/uploads/2019/11/1197_Latitude_At_Le_Meridian_Zhogshan_04_desktop-slider.jpg",
+        "https://lujocollective.com/wp-content/uploads/2021/07/1301_Le_Meridian_Hotel_02_desktop-slider.jpg",
+        "https://lujocollective.com/wp-content/uploads/2021/07/1194_Latitude_At_Le_Meridian_Zhogshan_01_desktop-slider.jpg",
+        "https://lujocollective.com/wp-content/uploads/2021/07/1202_Le_Bistrot_At_Le_Meridian_Zhongshan_05_desktop-slider.jpg",
+        "https://lujocollective.com/wp-content/uploads/2021/07/1207_Le_Mei_At_Le_Meridian_Zhongshan_02.jpg"
+      ],
+      "details": [
+        [
+          "Project completion",
+          "September 2018"
+        ],
+        [
+          "Site area",
+          "50,000 m²"
+        ],
+        [
+          "No. of units",
+          "304 guestrooms, including suites"
+        ],
+        [
+          "No. of stories",
+          "24"
+        ],
+        [
+          "Building height",
+          "98 m"
+        ]
+      ],
+      "description": [
+        "Located in Gangkou Town of Zhongshan City, Le Méridien Zhongshan offers an unexpected blend of new and ancient China with monuments, temples, modern shopping malls and verdant wetland parks all close by. There are 297 well-appointed elegant rooms and suites promising the ultimate in chic comfort design. For the exclusive dining experience, guests can indulge in Latest Recipe, Le Mei and Latitude 22. There are a total of 1,100 square meters of meeting and space, including 1 column-free, double-height Grand Ballroom and 7 function rooms with residential style breakout spaces. All events integrate exceptional service from a professional event management team, with cutting-edge technology, including state-of-the-art audio, video and teleconferencing equipment.",
+        "The architectural language reflects contemporary clean lines and asymmetrical gestures that create balance. The color palette nods to the signature Le Méridien’s grey undertone with accents that pays homage to the fragrant mountains of Zhongshan, creating a great sense of place to the hotel location."
+      ],
+      "featured": false
+    },
+    {
+      "slug": "185-rajdamri",
+      "title": "185 Rajdamri",
+      "type": "residential",
+      "property": "185 Rajdamri",
+      "location": "Bangkok, Thailand",
+      "scope": "Interior design",
+      "cover": "https://lujocollective.com/wp-content/uploads/2021/07/185.jpg",
+      "gallery": [
+        "https://lujocollective.com/wp-content/uploads/2021/07/185-Rajdamri-1.jpg",
+        "https://lujocollective.com/wp-content/uploads/2021/07/185-Rajdamri-2.jpg",
+        "https://lujocollective.com/wp-content/uploads/2021/07/185-Rajdamri-3.jpg",
+        "https://lujocollective.com/wp-content/uploads/2021/07/185-Rajdamri-4.jpg",
+        "https://lujocollective.com/wp-content/uploads/2021/07/185-Rajdamri-5.jpg",
+        "https://lujocollective.com/wp-content/uploads/2021/07/185-Rajdamri-7.jpg",
+        "https://lujocollective.com/wp-content/uploads/2021/07/185-Rajdamri-6.jpg",
+        "https://lujocollective.com/wp-content/uploads/2021/07/185-Rajdamri-9.jpg",
+        "https://lujocollective.com/wp-content/uploads/2021/07/185-Rajdamri-8.jpg",
+        "https://lujocollective.com/wp-content/uploads/2021/07/185-Rajdamri-10.jpg",
+        "https://lujocollective.com/wp-content/uploads/2021/07/185-Rajdamri-11.jpg",
+        "https://lujocollective.com/wp-content/uploads/2021/07/185-Rajdamri-12.jpg",
+        "https://lujocollective.com/wp-content/uploads/2021/07/185-Rajdamri-22.jpg",
+        "https://lujocollective.com/wp-content/uploads/2021/07/185-Rajdamri-21.jpg",
+        "https://lujocollective.com/wp-content/uploads/2021/07/185-Rajdamri-20.jpg",
+        "https://lujocollective.com/wp-content/uploads/2021/07/185-Rajdamri-19.jpg",
+        "https://lujocollective.com/wp-content/uploads/2021/07/185-Rajdamri-18.jpg",
+        "https://lujocollective.com/wp-content/uploads/2021/07/185-Rajdamri-17.jpg",
+        "https://lujocollective.com/wp-content/uploads/2021/07/185-Rajdamri-16.jpg",
+        "https://lujocollective.com/wp-content/uploads/2021/07/185-Rajdamri-15.jpg",
+        "https://lujocollective.com/wp-content/uploads/2021/07/185-Rajdamri-14.jpg",
+        "https://lujocollective.com/wp-content/uploads/2021/07/185-Rajdamri-13.jpg",
+        "https://lujocollective.com/wp-content/uploads/2021/07/185-Rajdamri-26.jpg",
+        "https://lujocollective.com/wp-content/uploads/2021/07/185-Rajdamri-25.jpg",
+        "https://lujocollective.com/wp-content/uploads/2021/07/185-Rajdamri-24.jpg",
+        "https://lujocollective.com/wp-content/uploads/2021/07/185-Rajdamri-23.jpg"
+      ],
+      "details": [],
+      "description": [],
+      "featured": false
+    },
+    {
+      "slug": "centara-maikhao-dream-villa",
+      "title": "Centara Maikhao Dream Villa Resort & Spa",
+      "type": "hospitality",
+      "property": "Centara Maikhao Dream Villa Resort & Spa",
+      "location": "Phuket, Thailand",
+      "scope": "Interior design",
+      "cover": "https://lujocollective.com/wp-content/uploads/2021/07/centara-potr.jpg",
+      "gallery": [
+        "https://lujocollective.com/wp-content/uploads/2021/07/2-Bedroom_Beachfront_Pool_Villa_2_O-1.jpg",
+        "https://lujocollective.com/wp-content/uploads/2021/07/3-Bedroom_Ocean_View_Pool_Villa_master_bedroom_O-1.jpg",
+        "https://lujocollective.com/wp-content/uploads/2021/07/62-1.jpg",
+        "https://lujocollective.com/wp-content/uploads/2021/07/164.jpg",
+        "https://lujocollective.com/wp-content/uploads/2021/07/138-1.jpg",
+        "https://lujocollective.com/wp-content/uploads/2021/07/412.jpg",
+        "https://lujocollective.com/wp-content/uploads/2021/07/146-1.jpg",
+        "https://lujocollective.com/wp-content/uploads/2021/07/155.jpg",
+        "https://lujocollective.com/wp-content/uploads/2021/07/234181576.jpg",
+        "https://lujocollective.com/wp-content/uploads/2021/07/1210.jpg",
+        "https://lujocollective.com/wp-content/uploads/2021/07/610.jpg",
+        "https://lujocollective.com/wp-content/uploads/2021/07/513.jpg",
+        "https://lujocollective.com/wp-content/uploads/2021/07/314.jpg",
+        "https://lujocollective.com/wp-content/uploads/2021/07/710.jpg",
+        "https://lujocollective.com/wp-content/uploads/2021/07/1010.jpg",
+        "https://lujocollective.com/wp-content/uploads/2021/07/1114-1.jpg",
+        "https://lujocollective.com/wp-content/uploads/2021/07/147396a_hb_a_010.jpg",
+        "https://lujocollective.com/wp-content/uploads/2021/07/156.jpg",
+        "https://lujocollective.com/wp-content/uploads/2021/07/MDP_03-mdp-two-bedroom-beachfront-pool-villa-04.jpg",
+        "https://lujocollective.com/wp-content/uploads/2021/07/MDP_04-mdp-three-bedroom-double-pool-villa-14.jpg",
+        "https://lujocollective.com/wp-content/uploads/2021/07/076b9709f68333f38bafdd46431a7a99.jpg",
+        "https://lujocollective.com/wp-content/uploads/2021/07/crop_9999_666_Villa-Narong-Centara-Maikhao-Dream-Puket-Thailand-Olivers-Travels-11.jpg",
+        "https://lujocollective.com/wp-content/uploads/2021/07/c2cd31f65552db64ec5b96cda990c93d.jpg",
+        "https://lujocollective.com/wp-content/uploads/2021/07/Maikhao-Dream-Bar_big_bu.jpg",
+        "https://lujocollective.com/wp-content/uploads/2021/07/Maikhao-Dream-Beachfront_big_bu.jpg",
+        "https://lujocollective.com/wp-content/uploads/2021/07/Maikhao-Dream-swimming-Pool_big_bu.jpg",
+        "https://lujocollective.com/wp-content/uploads/2021/07/MDP_01-mdp-one-bedroom-beachfront-pool-villa-05.jpg",
+        "https://lujocollective.com/wp-content/uploads/2021/07/MDP_02-mdp-two-bedroom-pool-villa-09.jpg",
+        "https://lujocollective.com/wp-content/uploads/2021/07/225.jpg",
+        "https://lujocollective.com/wp-content/uploads/2021/07/99.jpg",
+        "https://lujocollective.com/wp-content/uploads/2021/07/photo_32578815.jpg",
+        "https://lujocollective.com/wp-content/uploads/2021/07/AerialViewofMaikhaoDreamVillaResort26Spa.jpg"
+      ],
+      "details": [],
+      "description": [],
+      "featured": false
+    },
+    {
+      "slug": "the-warren-hong-kong",
+      "title": "The Warren Hong Kong",
+      "type": "residential",
+      "property": "The Warren",
+      "location": "Hong Kong",
+      "scope": "Interior design",
+      "cover": "https://lujocollective.com/wp-content/uploads/2021/07/warrenport.jpg",
+      "gallery": [
+        "https://lujocollective.com/wp-content/uploads/2021/07/111-1024x621-1.jpg",
+        "https://lujocollective.com/wp-content/uploads/2021/07/61-1024x791-1.jpg",
+        "https://lujocollective.com/wp-content/uploads/2021/07/71-1024x791-1.jpg",
+        "https://lujocollective.com/wp-content/uploads/2021/07/32-1024x791-1.jpg",
+        "https://lujocollective.com/wp-content/uploads/2021/07/121-751x1024-1.jpg",
+        "https://lujocollective.com/wp-content/uploads/2021/07/141-1024x683-1.jpg",
+        "https://lujocollective.com/wp-content/uploads/2021/07/151-1024x683-1.jpg"
+      ],
+      "details": [],
+      "description": [
+        "The Warren is Hong Kong’s first-ever Lanson Place Lifestyle Services Residence. It is located in Causeway Bay, Hong Kong’s premier shopping and business district, facing Victoria Harbour and the greenery of Victoria Park, and backed by Jardine’s Lookout. The Warren offers a symphony of style and sophistication. The luxurious residential tower offers 103 highly sought-after units, including units with 2 bedrooms and en suite 1 bedroom units as well as one special penthouse unit on the top floor.",
+        "Residents enjoy exclusive access to the Private Club with a 20m swimming pool, outdoor Jacuzzi, bar terrace, party zone, gym area, floating lounge, and lush landscapes. The Warren creates an enclave of boutique neighborhoods tucked between the vibrant shopping district of Causeway Bay and restaurant scene of Tin Hau. The de- sign echoes the colorful way of life from the people in the area, Neo Art-Deco style architecture and eclectic elements with hospitality- infused interiors. The residential units are thoughtfully designed with functions in every square inch while enhancing daylighting and views to the surrounding mountains and the Victoria Harbor."
+      ],
+      "featured": false
+    },
+    {
+      "slug": "the-pierre-hong-kong",
+      "title": "The Pierre Hong Kong",
+      "type": "residential",
+      "property": "The Pierre",
+      "location": "Hong Kong",
+      "scope": "Interior design",
+      "cover": "https://lujocollective.com/wp-content/uploads/2021/07/pierreport.jpg",
+      "gallery": [
+        "https://lujocollective.com/wp-content/uploads/2021/07/Pierre-16-1.jpg",
+        "https://lujocollective.com/wp-content/uploads/2021/07/Pierre-3.jpg",
+        "https://lujocollective.com/wp-content/uploads/2021/07/Pierre-4.jpg",
+        "https://lujocollective.com/wp-content/uploads/2021/07/Pierre-5.jpg",
+        "https://lujocollective.com/wp-content/uploads/2021/07/Pierre-7.jpg",
+        "https://lujocollective.com/wp-content/uploads/2021/07/Pierre-1.jpg",
+        "https://lujocollective.com/wp-content/uploads/2021/07/Pierre-8.jpg",
+        "https://lujocollective.com/wp-content/uploads/2021/07/Pierre-10.jpg",
+        "https://lujocollective.com/wp-content/uploads/2021/07/Pierre-11.jpg",
+        "https://lujocollective.com/wp-content/uploads/2021/07/Pierre-12.jpg",
+        "https://lujocollective.com/wp-content/uploads/2021/07/Pierre-13.jpg",
+        "https://lujocollective.com/wp-content/uploads/2021/07/Pierre-17.jpg",
+        "https://lujocollective.com/wp-content/uploads/2021/07/Pierre-15.jpg",
+        "https://lujocollective.com/wp-content/uploads/2021/07/Pierre-20.jpg",
+        "https://lujocollective.com/wp-content/uploads/2021/07/Pierre-21.jpg",
+        "https://lujocollective.com/wp-content/uploads/2021/07/Pierre-19.jpg",
+        "https://lujocollective.com/wp-content/uploads/2021/07/Pierre-18.jpg",
+        "https://lujocollective.com/wp-content/uploads/2021/07/Pierre-24.jpg",
+        "https://lujocollective.com/wp-content/uploads/2021/07/Pierre-6.jpg",
+        "https://lujocollective.com/wp-content/uploads/2021/07/Pierre-25.jpg",
+        "https://lujocollective.com/wp-content/uploads/2021/07/Pierre-2.jpg"
+      ],
+      "details": [
+        [
+          "Project completion",
+          "2014"
+        ],
+        [
+          "Project area",
+          "38,000 m²"
+        ],
+        [
+          "No. of units",
+          "72"
+        ],
+        [
+          "No. of stories",
+          "26"
+        ]
+      ],
+      "description": [
+        "The international hotel-style landmark residence, The Pierre is located at the heart of Hong Kong’s central business district. The property is set in the prestigious neighborhood of Central. Wing Tai Asia and Lanson Place Hotel have pooled their pre-eminence in their respective areas of expertise to create The Pierre, which offers the advantages of unparalleled quality in residential design and the unmatched standards of hospitality of Lanson Place Lifestyle Services. The elite lifestyle at The Pierre combines both the energetic pace of Central and the leisurely pace of SOHO.",
+        "Situated in the vibrant area of Mid-Levels Central, the property offers two deluxe, fully-furnished apartment packages to discerning elites: The Audrey Suite, inspired by world-famous jewelry brand Tiffany, is decorated in timeless design reflecting a jewel box concept; and The Meryl Suite, inspired by internationally- renowned fashion house Prada, is a modern metropolitan master piece that represents eclectic patterns and contemporary opulence."
+      ],
+      "featured": false
+    }
+  ]
+}

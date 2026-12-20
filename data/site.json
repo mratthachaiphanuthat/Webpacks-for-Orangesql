@@ -1,0 +1,41 @@
+{
+  "name": "LUJO Collective",
+  "brand": {
+    "word": "LUJO",
+    "small": "Collective"
+  },
+  "tagline": "Interior and Architectural Design",
+  "nav": [
+    {
+      "label": "Home",
+      "url": "/"
+    },
+    {
+      "label": "Portfolio",
+      "url": "/portfolio/"
+    },
+    {
+      "label": "About",
+      "url": "/about/"
+    },
+    {
+      "label": "Contact",
+      "url": "/contact/"
+    }
+  ],
+  "contact": {
+    "email": "admin@lujocollective.com",
+    "phone": "(432) 638-2315",
+    "studio": "12727 SW 136th St, Suite 6206, Miami, FL 33186",
+    "linkedin": "https://www.linkedin.com/company/lujocollective/"
+  },
+  "footer": {
+    "headline": "Let’s create your\n*dream space.*",
+    "button": {
+      "label": "Start a project",
+      "url": "/contact/"
+    },
+    "copyright": "© {year} LUJO Collective. All rights reserved.",
+    "note": "Lujo *(Spanish)* /loo-hoh/ — luxury, luxe, lushness"
+  }
+}

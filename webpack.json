@@ -1,0 +1,34 @@
+{
+  "format": "orangesql-webpack/1",
+  "id": "lujo-noir",
+  "name": "LUJO Noir",
+  "version": "1.0.0",
+  "description": "Dark, image-led portfolio site for LUJO Collective, interior and architectural design. Extracted from lujocollective.com/prod.",
+  "author": "LUJO Collective",
+  "made_for": "OrangeSQL, created by Mr. Atthachai Phanuthat",
+  "license": "Content and design: LUJO Collective. Fonts: SIL Open Font License (assets/fonts/OFL-*.txt).",
+  "orangesql": {
+    "theme": "themes/default/templates",
+    "content": "content/content.json",
+    "media": "content/media",
+    "media_prefix": "/media/lujo-noir/"
+  },
+  "data": {
+    "site": "data/site.json",
+    "projects": "data/projects.json",
+    "pages": "data/pages/"
+  },
+  "editor": {
+    "schema": "editor/schema.json",
+    "run": "python editor/editor.py",
+    "build": "python editor/build.py --preview",
+    "requires": "Python 3.9+, standard library only"
+  },
+  "routes": {
+    "/": "home",
+    "/about/": "page about",
+    "/contact/": "page contact",
+    "/portfolio/": "page portfolio",
+    "/<project-slug>/": "one page per item in data/projects.json"
+  }
+}

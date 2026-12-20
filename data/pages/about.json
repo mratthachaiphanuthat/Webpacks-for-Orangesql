@@ -1,0 +1,76 @@
+{
+  "title": "About",
+  "hero": {
+    "eyebrow": "About LUJO",
+    "title": "A creative collective beyond borders.",
+    "image": "https://lujocollective.com/wp-content/uploads/2023/08/11162021_LUJO_Collective1518-bw-.jpg"
+  },
+  "intro": {
+    "lead": "Founded early in 2021 amid challenging times, LUJO, the Spanish term for luxe and lush, is a creative collaboration that cultivates design synergies across architecture, interiors, furniture and graphic design.",
+    "paragraphs": [
+      "Spanning two coasts, from the Pacific to the Atlantic, LUJO curates bespoke built environments that enhance immersive luxe living in lifestyle projects and the most sought-after hospitality, conceptual retail, workplace and high-end residential work.",
+      "LUJO’s mantra of living luxuriously revolves around creating immersive experiences through a unique convergence of a well-cultured sense of place and an optimum approach to design; not less, not more.",
+      "Our collective brings together creative individuals from diverse backgrounds and locations: San Francisco, Los Angeles, Miami, Hawaii, Texas, India and the Philippines."
+    ]
+  },
+  "philosophy": {
+    "eyebrow": "Our philosophy",
+    "title": "Mission, vision & values.",
+    "pillars": [
+      {
+        "title": "Mission",
+        "items": [
+          "Elevate life through thoughtful design and consistently create immersive experiences.",
+          "Cultivate entrepreneurship in a collaborative platform that promotes synergy between creative disciplines.",
+          "Promote individual expression of ideas to achieve an ultimate collective solution."
+        ]
+      },
+      {
+        "title": "Vision",
+        "items": [
+          "To be the most sought-after creative design collective, providing quintessential designs focused on immersive experiences, human wellness and sustainable solutions."
+        ]
+      },
+      {
+        "title": "Values",
+        "items": [
+          "**L**ive life luxuriously through embracing experiences.",
+          "**U**nderstand every client’s unique needs and provide personalized services.",
+          "**J**uxtapose differences to achieve balance and harmony.",
+          "**O**vercome challenges through highly collaborative efforts."
+        ]
+      }
+    ]
+  },
+  "team": {
+    "eyebrow": "Our team",
+    "title": "Led by masters of their craft.",
+    "text": "LUJO hand-selects interior architects, interior designers, product designers and graphic designers who stand out as leaders in their field, with backgrounds in luxury hospitality, coveted residential, inspirational retail and progressive workplace.",
+    "members": [
+      {
+        "name": "Craig Wora",
+        "role": "Founder & Principal · IIDA, NCIDQ, LEED GA",
+        "quote": "“Form follows passion.”",
+        "bio": "An award-winning interior and architectural designer with diverse experience in commercial interiors, hospitality and high-end residential design. From a spa resort in the Caribbean to a mixed-use complex in the Middle East and ultra-hip hotels in North America, Craig has collaborated with St. Regis, Ritz-Carlton, Waldorf Astoria, Jumeirah, W Hotels and The James Hotels. A proactive proponent of sustainable design, many of his projects have achieved LEED Platinum.",
+        "image": "https://lujocollective.com/wp-content/uploads/2021/07/craig.jpg",
+        "email": "craig@lujocollective.com"
+      },
+      {
+        "name": "Natalie Tiller",
+        "role": "Founding Partner, Design & Marketing Director · IIDA, LEED AP, WELL AP",
+        "quote": "Design that performs and endures beyond trend.",
+        "bio": "An entrepreneurial force who celebrates the human experience through the built interior. LEED and WELL accredited, Natalie creates spaces that support human and environmental health across hospitality, workplace, multi-family and high-end residential. She has led design for Wynn Resorts, St. Regis and Mandarin Oriental, and her work has been featured in Architectural Digest.",
+        "image": "https://lujocollective.com/wp-content/uploads/2021/07/natalie-headshot2.png",
+        "email": "natalie@lujocollective.com"
+      }
+    ]
+  },
+  "cta": {
+    "eyebrow": "Work with us",
+    "title": "Tell us about the space you imagine.",
+    "button": {
+      "label": "Contact the studio",
+      "url": "/contact/"
+    }
+  }
+}

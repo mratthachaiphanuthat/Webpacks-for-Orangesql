@@ -1,0 +1,19 @@
+{
+  "title": "Contact",
+  "hero": {
+    "eyebrow": "Contact",
+    "title": "Let’s create your dream space."
+  },
+  "form": {
+    "enabled": false,
+    "action": "",
+    "project_types": [
+      "Hospitality",
+      "High-end residential",
+      "Conceptual retail",
+      "Workplace",
+      "Other"
+    ],
+    "note": "OrangeSQL has no form handler yet. Leave this off and visitors use the email link, or set an action URL that accepts the form."
+  }
+}
