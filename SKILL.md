@@ -61,9 +61,13 @@ content/media/<pack-id>/        the pack's files, served at /media/<pack-id>/ (o
 - `base.html` is loaded as `core/base.html`. It must define `{% block title %}` and `{% block content %}`.
   `request` is available (use `request.path` for the active menu item).
 - `home.html` (`/`) gets `posts` (published posts, newest first).
-- `detail.html` (`/<slug>/`) gets `post` (`title`, `slug`, `body`, `kind`, `created`). Bodies imported
-  from the pack contain built HTML: render with `{{ post.body|safe }}` when it contains `<`,
-  otherwise `{{ post.body|linebreaks }}` (posts typed in the OrangeSQL admin are plain text).
+- `detail.html` (`/<slug>/`) gets `post` (`title`, `slug`, `body`, `kind`, `created`). Always output
+  `{{ post.body_html }}`: it returns imported pages as their built HTML (`post.is_built` is true) and
+  turns text typed in the admin into safe paragraphs with the images added by the uploader
+  (`![alt](/media/…)` lines). Use `{% if post.is_built %}` to skip your page header for built pages.
+  (OrangeSQL 0.2+.)
+- Images uploaded in the admin are files under `/media/uploads/YYYY/MM/`; the image library indexes
+  them and every image a deploy copies into `/media/`.
 - Files in `content/media/` are served at `/media/`.
 - Slugs are one segment: a collection item `foo` lives at `/foo/`, so reserve page slugs
   (`about`, `contact`, `portfolio`, `admin`, `media`, `static`, `deploy`, `account`).
