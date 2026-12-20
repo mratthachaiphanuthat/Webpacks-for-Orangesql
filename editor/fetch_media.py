@@ -1,4 +1,4 @@
-"""Copy every remote image the pack uses into assets/images/ and point the data at the copies.
+"""Copy every remote image the pack uses into content/media/lujo-noir/images/ and point the data at the copies.
 
     python editor/fetch_media.py          # download, then rewrite data/*.json
     python editor/fetch_media.py --dry    # only list what would be downloaded
@@ -14,7 +14,7 @@ import urllib.request
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-IMAGES = ROOT / "assets" / "images"
+IMAGES = ROOT / "content" / "media" / "lujo-noir" / "images"
 URL = re.compile(r"^https?://\S+\.(?:jpe?g|png|gif|webp|svg|avif)$", re.I)
 
 
@@ -71,7 +71,7 @@ def main():
         if new != data and not dry:
             f.write_text(json.dumps(new, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     ok = sum(1 for v in done.values() if v.startswith("images/"))
-    print("{} image(s) now in assets/images/.".format(ok))
+    print("{} image(s) now in content/media/lujo-noir/images/.".format(ok))
     if failed:
         print("{} could not be downloaded (left as links):\n  ".format(len(failed)) + "\n  ".join(failed))
 

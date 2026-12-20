@@ -26,7 +26,7 @@ Use this skill when an AI tool creates a site template for OrangeSQL, or convert
    new line = line break. Links allow only `/`, `#`, `https://`, `http://`, `mailto:`, `tel:`.
 5. **Escape braces** (`{` `}`) when writing data into Django templates, and wrap baked page bodies in
    `{% verbatim %}`, so content can never become template code.
-6. **Self-host fonts** that allow it (SIL OFL, Apache) in `assets/fonts/` with their licence files.
+6. **Self-host fonts** that allow it (SIL OFL, Apache) in `content/media/<pack-id>/fonts/` with their licence files.
    Do not ship commercial fonts or code from paid themes unless the owner holds the licence.
    Never load Google Fonts or other trackers from visitors' browsers (GDPR).
 7. **Standard library only** for editor Python (Python 3.9+), so it runs anywhere with `python`.
@@ -42,18 +42,18 @@ README.md                       how the owner edits and deploys this pack
 data/site.json                  site-wide settings: name, menu, contact, footer
 data/pages/<page>.json          one file per page (home.json is required)
 data/<collection>.json          lists such as projects: {"types": [...], "items": [...]}
-assets/css/style.css            the design
-assets/js/main.js               small vanilla JS only (menu, slider, filters, lightbox)
-assets/fonts/                   self-hosted fonts + fonts.css + licences
-assets/images/                  images the pack owns (uploads land here)
 editor/schema.json              editable fields (orangesql-editor/1)
 editor/render.py                data -> HTML (one function per page type)
 editor/build.py                 writes the OrangeSQL output below, and dist/preview/ with --preview
 editor/editor.py                local web editor: forms from the schema, save, rebuild, preview, publish
-editor/fetch_media.py           copies remote images into assets/images/
+editor/fetch_media.py           copies remote images into the pack's images/ folder
 themes/default/templates/       BUILT: base.html, home.html, detail.html
 content/content.json            BUILT: OrangeSQL pages (core.post fixture)
-content/media/<pack-id>/        BUILT: copy of assets/, served at /media/<pack-id>/
+content/media/<pack-id>/        the pack's files, served at /media/<pack-id>/ (one copy only):
+  css/style.css                   the design
+  js/main.js                      small vanilla JS only (menu, slider, filters, lightbox)
+  fonts/                          self-hosted fonts + fonts.css + licences
+  images/                         images the pack owns (uploads land here; resize to <= 1800 px)
 ```
 
 ## What OrangeSQL gives the templates
@@ -106,7 +106,7 @@ Every key in a data file that a visitor can see must appear in the schema.
 
 1. Collect the real content (pages, collections, contact details) into `data/` JSON. Keep wording
    from the source; drop demo filler, trackers, comments and builder markup.
-2. Write `assets/css/style.css` and minimal `assets/js/main.js`. Respect `prefers-reduced-motion`.
+2. Write `content/media/<pack-id>/css/style.css` and minimal `js/main.js`. Respect `prefers-reduced-motion`.
 3. Write `editor/render.py`: one function per page type, everything escaped, using `asset()` for
    images and `url()` for links. A `layout(site, title, body, current, theme)` function produces both
    the Django `base.html` (`theme=True`) and static preview pages.
@@ -116,5 +116,6 @@ Every key in a data file that a visitor can see must appear in the schema.
 6. Run `python editor/build.py --preview`, open `dist/preview/index.html` (serve the folder) and
    compare with the source design at desktop and phone widths.
 7. Commit the built `themes/` and `content/` too (OrangeSQL deploys what is in the repo), but not `dist/`.
+   Keep the repo download under 50 MB (OrangeSQL's deploy limit): resize photos, never keep two copies.
 8. In OrangeSQL: *Projects > Add* the repo URL and branch, then *Deploy*. Optional: add the push
    webhook so every publish from the editor deploys automatically.

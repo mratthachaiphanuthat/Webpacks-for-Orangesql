@@ -3,7 +3,7 @@
   "hero": {
     "eyebrow": "About LUJO",
     "title": "A creative collective beyond borders.",
-    "image": "https://lujocollective.com/wp-content/uploads/2023/08/11162021_LUJO_Collective1518-bw-.jpg"
+    "image": "images/2023/08/11162021_LUJO_Collective1518-bw-.jpg"
   },
   "intro": {
     "lead": "Founded early in 2021 amid challenging times, LUJO, the Spanish term for luxe and lush, is a creative collaboration that cultivates design synergies across architecture, interiors, furniture and graphic design.",
@@ -52,7 +52,7 @@
         "role": "Founder & Principal · IIDA, NCIDQ, LEED GA",
         "quote": "“Form follows passion.”",
         "bio": "An award-winning interior and architectural designer with diverse experience in commercial interiors, hospitality and high-end residential design. From a spa resort in the Caribbean to a mixed-use complex in the Middle East and ultra-hip hotels in North America, Craig has collaborated with St. Regis, Ritz-Carlton, Waldorf Astoria, Jumeirah, W Hotels and The James Hotels. A proactive proponent of sustainable design, many of his projects have achieved LEED Platinum.",
-        "image": "https://lujocollective.com/wp-content/uploads/2021/07/craig.jpg",
+        "image": "images/2021/07/craig.jpg",
         "email": "craig@lujocollective.com"
       },
       {
@@ -60,7 +60,7 @@
         "role": "Founding Partner, Design & Marketing Director · IIDA, LEED AP, WELL AP",
         "quote": "Design that performs and endures beyond trend.",
         "bio": "An entrepreneurial force who celebrates the human experience through the built interior. LEED and WELL accredited, Natalie creates spaces that support human and environmental health across hospitality, workplace, multi-family and high-end residential. She has led design for Wynn Resorts, St. Regis and Mandarin Oriental, and her work has been featured in Architectural Digest.",
-        "image": "https://lujocollective.com/wp-content/uploads/2021/07/natalie-headshot2.png",
+        "image": "images/2021/07/natalie-headshot2.jpg",
         "email": "natalie@lujocollective.com"
       }
     ]

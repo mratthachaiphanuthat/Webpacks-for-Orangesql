@@ -6,12 +6,13 @@
   "description": "Dark, image-led portfolio site for LUJO Collective, interior and architectural design. Extracted from lujocollective.com/prod.",
   "author": "LUJO Collective",
   "made_for": "OrangeSQL, created by Mr. Atthachai Phanuthat",
-  "license": "Content and design: LUJO Collective. Fonts: SIL Open Font License (assets/fonts/OFL-*.txt).",
+  "license": "Content and design: LUJO Collective. Fonts: SIL Open Font License (content/media/lujo-noir/fonts/OFL-*.txt).",
   "orangesql": {
     "theme": "themes/default/templates",
     "content": "content/content.json",
     "media": "content/media",
-    "media_prefix": "/media/lujo-noir/"
+    "media_prefix": "/media/lujo-noir/",
+    "assets": "content/media/lujo-noir"
   },
   "data": {
     "site": "data/site.json",

@@ -3,10 +3,9 @@
     python editor/build.py            # write the OrangeSQL theme + content (commit these, then Deploy)
     python editor/build.py --preview  # also write a static preview to dist/preview/
 
-Reads:   data/site.json, data/projects.json, data/pages/*.json, assets/
+Reads:   data/site.json, data/projects.json, data/pages/*.json
 Writes:  themes/default/templates/{base,home,detail}.html
          content/content.json            (one OrangeSQL page per site page and project)
-         content/media/lujo-noir/        (a copy of assets/)
 Only the Python standard library is used.
 """
 import json
@@ -18,6 +17,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import render  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
+ASSETS = ROOT / "content" / "media" / render.PACK_ID  # CSS, JS, fonts, images: served at /media/lujo-noir/
 AUTHOR = ["atthachai"]  # OrangeSQL username that owns imported pages (falls back to the deploying user)
 STAMP = "2026-12-20T00:00:00Z"
 
@@ -94,10 +94,6 @@ def build_content(site, projects, pages):
     cdir = ROOT / "content"
     cdir.mkdir(exist_ok=True)
     (cdir / "content.json").write_text(json.dumps(rows, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
-    media = cdir / "media" / render.PACK_ID
-    if media.exists():
-        shutil.rmtree(media)
-    shutil.copytree(ROOT / "assets", media, ignore=shutil.ignore_patterns(".gitkeep", ".DS_Store"))
     return len(rows)
 
 
@@ -111,7 +107,7 @@ def build_preview(site, projects, pages):
         d = out / slug
         d.mkdir()
         (d / "index.html").write_text(render.layout(site, title + " · " + site["name"], body, url), encoding="utf-8")
-    shutil.copytree(ROOT / "assets", out / "media" / render.PACK_ID)
+    shutil.copytree(ASSETS, out / "media" / render.PACK_ID)
     return out
 
 

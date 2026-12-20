@@ -35,7 +35,7 @@ import build  # noqa: E402
 SCHEMA = json.loads((HERE / "schema.json").read_text(encoding="utf-8"))
 DOCS = {d["id"]: d for d in SCHEMA["documents"]}
 TOKEN = secrets.token_urlsafe(24)
-IMAGES = ROOT / "assets" / "images"
+IMAGES = ROOT / "content" / "media" / SCHEMA["pack"] / "images"
 MAX_UPLOAD = 25 * 1024 * 1024
 IMAGE_TYPES = {".jpg", ".jpeg", ".png", ".webp", ".gif", ".svg", ".avif"}
 e = lambda v: html.escape(str(v if v is not None else ""), quote=True)  # noqa: E731
@@ -68,7 +68,7 @@ def safe_name(name):
 
 
 def store_upload(part):
-    """Save an uploaded image in assets/images/ and return its pack path."""
+    """Save an uploaded image in content/media/<pack>/images/ and return its pack path."""
     stem, ext = safe_name(part["filename"])
     if ext not in IMAGE_TYPES:
         raise ValueError("Only image files can be uploaded ({}).".format(", ".join(sorted(IMAGE_TYPES))))

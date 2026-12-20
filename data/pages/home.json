@@ -8,10 +8,10 @@
       "url": "/portfolio/"
     },
     "slides": [
-      "https://lujocollective.com/wp-content/uploads/2021/07/Le_Meridien_Zhongshan-Zhongshan-Suite-7-973978-1.jpg",
-      "https://lujocollective.com/wp-content/uploads/2021/07/1201_Le_Bistrot_At_Le_Meridian_Zhongshan_04_desktop-slider.jpg",
-      "https://lujocollective.com/wp-content/uploads/2021/07/d49101ad6fddebcb728c93de519aa4a2.jpg",
-      "https://lujocollective.com/wp-content/uploads/2021/07/LM-ZS-02.jpg"
+      "images/2021/07/Le_Meridien_Zhongshan-Zhongshan-Suite-7-973978-1.jpg",
+      "images/2021/07/1201_Le_Bistrot_At_Le_Meridian_Zhongshan_04_desktop-slider.jpg",
+      "images/2021/07/d49101ad6fddebcb728c93de519aa4a2.jpg",
+      "images/2021/07/LM-ZS-02.jpg"
     ]
   },
   "definition": {
@@ -51,8 +51,8 @@
       "Our collective brings together architects, interior designers, furniture and graphic designers from San Francisco, Los Angeles, Miami, Hawaii, Texas, India and the Philippines."
     ],
     "images": [
-      "https://lujocollective.com/wp-content/uploads/2021/07/30-1.jpg",
-      "https://lujocollective.com/wp-content/uploads/2019/11/Le_Meridien_Zhongshan-Zhongshan-Suite-7-973978-copy.jpg"
+      "images/2021/07/30-1.jpg",
+      "images/2019/11/Le_Meridien_Zhongshan-Zhongshan-Suite-7-973978-copy.jpg"
     ],
     "button": {
       "label": "Start a conversation",
@@ -65,35 +65,35 @@
     "logos": [
       {
         "name": "St. Regis Hotels & Resorts",
-        "image": "https://lujocollective.com/wp-content/uploads/2023/02/St.-Regis-Hotels-and-Residences.png"
+        "image": "images/2023/02/St.-Regis-Hotels-and-Residences.png"
       },
       {
         "name": "Rosewood Hotels & Resorts",
-        "image": "https://lujocollective.com/wp-content/uploads/2023/02/Rosewood-Hotels-Resorts.png"
+        "image": "images/2023/02/Rosewood-Hotels-Resorts.png"
       },
       {
         "name": "Bahia Beach Development",
-        "image": "https://lujocollective.com/wp-content/uploads/2023/02/Bahia-Beach-Development-Puerto-Rico.png"
+        "image": "images/2023/02/Bahia-Beach-Development-Puerto-Rico.png"
       },
       {
         "name": "SB Architects",
-        "image": "https://lujocollective.com/wp-content/uploads/2023/02/SB-Architects.png"
+        "image": "images/2023/02/SB-Architects.png"
       },
       {
         "name": "CTF Development",
-        "image": "https://lujocollective.com/wp-content/uploads/2023/02/CTF-Development.png"
+        "image": "images/2023/02/CTF-Development.png"
       },
       {
         "name": "Unicorp Development",
-        "image": "https://lujocollective.com/wp-content/uploads/2023/02/Unicorp-Development-Orlanda-Florida.png"
+        "image": "images/2023/02/Unicorp-Development-Orlanda-Florida.png"
       },
       {
         "name": "Casa Natal",
-        "image": "https://lujocollective.com/wp-content/uploads/2023/02/Casa-Natal-Birth-Wellness-Center.png"
+        "image": "images/2023/02/Casa-Natal-Birth-Wellness-Center.png"
       },
       {
         "name": "Paper Culture",
-        "image": "https://lujocollective.com/wp-content/uploads/2023/02/PaperCulture.png"
+        "image": "images/2023/02/PaperCulture.png"
       }
     ]
   }
